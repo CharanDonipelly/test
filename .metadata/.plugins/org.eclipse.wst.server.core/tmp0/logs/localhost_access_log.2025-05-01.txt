@@ -1,0 +1,11 @@
+127.0.0.1 - - [01/May/2025:14:51:28 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [01/May/2025:14:51:31 +0530] "GET /demojsp/demo.html HTTP/1.1" 200 365
+127.0.0.1 - - [01/May/2025:14:51:57 +0530] "GET /demojsp/demo1.jsp?nm=charan&ag=23&des=software+developer HTTP/1.1" 200 163
+127.0.0.1 - - [01/May/2025:15:02:25 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:25 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:26 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:26 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:26 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:26 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:27 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [01/May/2025:15:02:36 +0530] "GET /demojsp/demo1.jsp?nm=charan&ag=23&des=software+developer HTTP/1.1" 200 169

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" version="4.0">
+  <display-name>registration</display-name>
+  <servlet>
+  <servlet-name>reg</servlet-name>
+  <servlet-class>registration.RegLoginPage</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>reg</servlet-name>
+  <url-pattern>/reglogin</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  <servlet-name>regsign</servlet-name>
+  <servlet-class>registration.RegSignUpPage</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>regsign</servlet-name>
+  <url-pattern>/regsignup</url-pattern>
+  </servlet-mapping>
+  
+</web-app>

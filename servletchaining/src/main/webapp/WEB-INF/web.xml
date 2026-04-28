@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" version="4.0">
+  <display-name>servletchaining</display-name>
+  <servlet>
+  <servlet-name>signup</servlet-name>
+  <servlet-class>servletchaininglogin.SignUpPage</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>signup</servlet-name>
+  <url-pattern>/sign</url-pattern>
+  </servlet-mapping>
+  <servlet>
+  <servlet-name>demoo</servlet-name>
+  <servlet-class>servletchaininglogin.NewProgram</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>demoo</servlet-name>
+  <url-pattern>/demo</url-pattern>
+  </servlet-mapping>
+  
+</web-app>

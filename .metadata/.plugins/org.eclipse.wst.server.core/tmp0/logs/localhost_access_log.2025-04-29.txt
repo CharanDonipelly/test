@@ -1,0 +1,14 @@
+127.0.0.1 - - [29/Apr/2025:14:13:36 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [29/Apr/2025:14:13:38 +0530] "GET /servletlifecycle/index.html HTTP/1.1" 200 237
+127.0.0.1 - - [29/Apr/2025:14:13:39 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [29/Apr/2025:14:13:48 +0530] "GET /servletlifecycle/life?nm=charan HTTP/1.1" 200 -
+127.0.0.1 - - [29/Apr/2025:14:14:33 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [29/Apr/2025:14:15:03 +0530] "GET /servletlifecycle/life?nm=charan36 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Apr/2025:14:20:24 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [29/Apr/2025:14:20:35 +0530] "GET /servletlifecycle/life?nm=charan HTTP/1.1" 200 -
+127.0.0.1 - - [29/Apr/2025:14:58:36 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [29/Apr/2025:14:58:49 +0530] "GET /servletlifecycle/life?nm=charan HTTP/1.1" 200 -
+127.0.0.1 - - [29/Apr/2025:15:05:50 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [29/Apr/2025:15:05:58 +0530] "GET /servletlifecycle/life?nm=charean HTTP/1.1" 200 -
+127.0.0.1 - - [29/Apr/2025:15:13:41 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [29/Apr/2025:15:13:48 +0530] "GET /servletlifecycle/life?nm=charan HTTP/1.1" 200 -

@@ -1,0 +1,10 @@
+127.0.0.1 - - [30/Apr/2025:22:18:10 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [30/Apr/2025:22:18:13 +0530] "GET /demojsp/demo.html HTTP/1.1" 200 207
+127.0.0.1 - - [30/Apr/2025:22:18:14 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [30/Apr/2025:22:19:31 +0530] "GET /demojsp/demo.html HTTP/1.1" 200 232
+127.0.0.1 - - [30/Apr/2025:22:19:36 +0530] "GET /demojsp/life?nm=charan HTTP/1.1" 404 768
+127.0.0.1 - - [30/Apr/2025:22:21:42 +0530] "GET /demojsp/demo.html HTTP/1.1" 304 -
+127.0.0.1 - - [30/Apr/2025:22:21:45 +0530] "GET /demojsp/life?nm=charan HTTP/1.1" 404 768
+127.0.0.1 - - [30/Apr/2025:22:22:26 +0530] "GET /demojsp/demo.html HTTP/1.1" 200 237
+127.0.0.1 - - [30/Apr/2025:22:22:29 +0530] "GET /demojsp/demo1.jsp?nm=charan HTTP/1.1" 200 140
+127.0.0.1 - - [30/Apr/2025:22:29:06 +0530] "GET /demojsp/demo1.jsp?nm=charan HTTP/1.1" 200 147
